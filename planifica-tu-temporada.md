@@ -121,11 +121,11 @@ Día suave: a 6:15 min/km, unas 145 pulsaciones.
 Marca reciente: 10 km en 54:30, en octubre.
 ```
 
+Las capturas pueden enseñar el mapa de donde vives. Recórtalo antes de enviarlas.
+
 **Conectando Strava a Claude: hay que pagar.** Strava solo deja conectarlo a quien tiene su suscripción de pago. Si ya la tienes, en la app de Strava ve a Tú → Ajustes → Asistentes de IA, elige Claude y sigue los pasos. Claude podrá leer tus entrenos, pero no cambiarlos ni borrarlos. Strava no incluye ChatGPT en esta conexión: ahí, usa capturas o escríbelo.
 
 No hace falta que pagues para usar el prompt: con capturas o escribiendo tus datos también te hace el plan.
-
-Las capturas pueden enseñar el mapa de donde vives. Recórtalo antes de enviarlas.
 
 ¿No usas Strava? Sirve cualquier reloj o app, o lo que recuerdes. Si no tienes un dato, dile que no lo sabes.
 

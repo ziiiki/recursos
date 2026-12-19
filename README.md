@@ -1,31 +1,21 @@
 # Recursos de @ziiiiki.project
 
-## Català
+Català · [Castellano](README.es.md)
 
-Aquí hi ha el que prometo als reels de [@ziiiiki.project](https://www.instagram.com/ziiiiki.project/). És gratis: entra, copia i prova-ho.
+Soc l'Adrià. Em preparo per al meu primer Ironman i construeixo coses amb IA. Aquí deixo el que comparteixo als reels de [@ziiiiki.project](https://www.instagram.com/ziiiiki.project/), perquè ho provis i n'aprenguis.
 
-**Has comentat PROMPT?** És un text per copiar a Claude o ChatGPT. La IA t'entrevista i després et planifica la temporada, de la cursa cap enrere.
+## Què has comentat?
 
-### [→ Obre el prompt en català](planifica-la-teva-temporada.md)
+| Paraula | Què és | Tipus |
+|---|---|---|
+| **PROMPT** | [**Planifica la teva temporada amb IA**](prompts/planifica-temporada/ca.md). La IA t'entrevista i després et fa el pla, de la cursa cap enrere. | Prompt |
 
-## Castellano
+## Què hi trobaràs
 
-Aquí está lo que prometo en los reels. Es gratis: entra, copia y pruébalo.
+- **Prompts:** textos per copiar i enganxar en un xat de Claude o ChatGPT.
+- **Skills:** instruccions que es guarden a Claude perquè sàpiga fer una feina concreta. Encara no n'hi ha cap.
+- **Apps:** prototips petits per veure com estan fets i aprendre'n. Encara no n'hi ha cap.
 
-**¿Has comentado PROMPT?** Es un texto para copiar en Claude o ChatGPT. La IA te entrevista y después te planifica la temporada, de la carrera hacia atrás.
-
-### [→ Abre el prompt en castellano](planifica-tu-temporada.md)
-
-## English
-
-This is what I promise in my reels. It's free: open it, copy it and try it.
-
-**Did you comment PROMPT?** It's a text to copy into Claude or ChatGPT. The AI interviews you, then plans your season backwards from race day.
-
-### [→ Open the prompt in English](plan-your-season.md)
-
----
-
-Fes-lo servir i canvia'l com vulguis · Úsalo y cámbialo como quieras · Use it and change it as you like
+A cada pàgina hi ha què és, què necessites i com fer-ho servir. És gratis, i ho pots canviar i compartir com vulguis. Si alguna cosa no et funciona, escriu-me per Instagram.
 
 Adrià

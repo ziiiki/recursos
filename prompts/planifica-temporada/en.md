@@ -1,6 +1,6 @@
 # Plan your season with AI
 
-[Català](planifica-la-teva-temporada.md) · [Castellano](planifica-tu-temporada.md) · English
+[Català](ca.md) · [Castellano](es.md) · English
 
 1. Tap the copy button, top right of the grey box.
 2. Paste the text into a new Claude or ChatGPT chat and send it.
@@ -138,4 +138,4 @@ AI makes mistakes. Check the dates and, if a session looks crazy to you, don't d
 
 This is not medical advice. If something hurts, or you have a health problem, talk to a doctor or a physio before starting.
 
-[← All resources](README.md)
+[← All resources](../../README.md)

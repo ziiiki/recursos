@@ -1,6 +1,6 @@
 # Planifica la teva temporada amb IA
 
-Català · [Castellano](planifica-tu-temporada.md) · [English](plan-your-season.md)
+Català · [Castellano](es.md) · [English](en.md)
 
 1. Toca el botó de copiar, a dalt a la dreta del requadre gris.
 2. Enganxa el text en un xat nou de Claude o ChatGPT i envia'l.
@@ -142,4 +142,4 @@ La IA s'equivoca. Revisa les dates i, si un entrenament et sembla una barbaritat
 
 Això no és consell mèdic. Si et fa mal alguna cosa, o tens un problema de salut, parla amb un metge o un fisio abans de començar.
 
-[← Tots els recursos](README.md)
+[← Tots els recursos](../../README.md)

@@ -1,6 +1,6 @@
 # Recursos de @ziiiiki.project
 
-Aquí está lo que prometo en los reels de [@ziiiiki.project](https://www.instagram.com/ziiiiki.project/). Es gratis y no hace falta registrarse: entra, copia y pruébalo.
+Aquí está lo que prometo en los reels de [@ziiiiki.project](https://www.instagram.com/ziiiiki.project/). Es gratis: entra, copia y pruébalo.
 
 | Comentaste | Qué es | |
 |---|---|---|

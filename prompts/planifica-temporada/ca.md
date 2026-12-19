@@ -1,6 +1,6 @@
 # Planifica la teva temporada amb IA
 
-Català · [Castellano](es.md) · [English](en.md)
+Català · [Castellano](es.md)
 
 1. Toca el botó de copiar, a dalt a la dreta del requadre gris.
 2. Enganxa el text en un xat nou de Claude o ChatGPT i envia'l.

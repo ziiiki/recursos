@@ -18,8 +18,9 @@ como mucho tres por mensaje y espera mis respuestas antes de seguir:
 - Otras carreras que tengo o quiero hacer antes, con fecha.
 - Mis datos reales de las últimas 4-8 semanas: km u horas por semana,
   tirada más larga, ritmos y pulsaciones de los días suaves, y marcas
-  recientes. No tienes acceso a mi Strava ni a mi reloj: pídeme que te
-  pegue los datos o que te mande capturas.
+  recientes. Si tengo Strava conectado a este chat, léelos de ahí y
+  enséñame lo que has encontrado. Si no, pídeme que te los escriba o que
+  te mande capturas; no me hace falta conectar nada.
 - Mi disponibilidad real: días y horas por semana, qué días no puedo y
   qué días entreno con grupo.
 - Material, y desde cuándo lo uso: bici, piscina, gimnasio.
@@ -108,7 +109,7 @@ Empieza ahora con las primeras preguntas.
 
 ## Cómo pasarle tus datos de Strava
 
-El chat no ve tu Strava. Tienes dos maneras de dárselos:
+**Gratis, sin conectar nada.** Con la cuenta gratuita de Strava puedes hacerlo de dos maneras:
 
 - **Con capturas, desde el móvil.** Haz capturas de tus últimas semanas de entreno y de dos o tres entrenos normales, y adjúntalas al chat.
 - **Escribiéndolo.** Con algo así basta:
@@ -119,6 +120,10 @@ Tirada más larga: 12 km.
 Día suave: a 6:15 min/km, unas 145 pulsaciones.
 Marca reciente: 10 km en 54:30, en octubre.
 ```
+
+**Conectando Strava a Claude: hay que pagar.** Strava solo deja conectarlo a quien tiene su suscripción de pago. Si ya la tienes, en la app de Strava ve a Tú → Ajustes → Asistentes de IA, elige Claude y sigue los pasos. Claude podrá leer tus entrenos, pero no cambiarlos ni borrarlos. Strava no incluye ChatGPT en esta conexión: ahí, usa capturas o escríbelo.
+
+No hace falta que pagues para usar el prompt: con capturas o escribiendo tus datos también te hace el plan.
 
 Las capturas pueden enseñar el mapa de donde vives. Recórtalo antes de enviarlas.
 

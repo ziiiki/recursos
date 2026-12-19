@@ -1,5 +1,7 @@
 # Planifica tu temporada con IA
 
+[Català](planifica-la-teva-temporada.md) · Castellano · [English](plan-your-season.md)
+
 1. Toca el botón de copiar, arriba a la derecha del recuadro gris.
 2. Pega el texto en un chat nuevo de Claude o ChatGPT y envíalo.
 3. Contesta a lo que te pregunte. Primero te entrevista; el plan viene después.
